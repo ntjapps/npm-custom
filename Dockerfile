@@ -1,7 +1,7 @@
 # Base pinned by digest (multi-arch index): `docker buildx imagetools inspect node:lts-alpine`, copy the top-level "Digest:".
 # Dependabot (docker, target dev) opens a PR when the digest moves. Global npm packages are version-pinned: bump them
 # deliberately (`npm view <pkg> version`).
-FROM node:lts-alpine@sha256:df75aada7d777a1df91caffb68473c444bd6c9704280d878e6d66b4f638a58d3
+FROM node:lts-alpine@sha256:5f34ae846dc28d3666d2929d94301a3cf79ca946c36f467525ee869dfb171e33
 
 # Set Cypress Environment Variables
 ENV CYPRESS_CACHE_FOLDER=/var/cache/Cypress
@@ -12,7 +12,7 @@ RUN apk --no-cache update && apk --no-cache upgrade && \
     mkdir -p ~/.ssh && \
     ssh-keyscan github.com >> ~/.ssh/known_hosts && \
     mkdir -p /var/cache/Cypress && chmod a+rwx /var/cache/Cypress && \
-    npm install -g pnpm@12.29.0 npm@12.2.3 && \
+    npm install -g pnpm@12.30.1 npm@12.2.3 && \
     npm install -g @vue/cli@5.0.9 @angular/cli@22.3.2
 
 # Check NPM test
