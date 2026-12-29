@@ -12,7 +12,7 @@ RUN apk --no-cache update && apk --no-cache upgrade && \
     mkdir -p ~/.ssh && \
     ssh-keyscan github.com >> ~/.ssh/known_hosts && \
     mkdir -p /var/cache/Cypress && chmod a+rwx /var/cache/Cypress && \
-    npm install -g pnpm@12.30.1 npm@12.2.3 && \
+    npm install -g pnpm@12.31.0 npm@12.2.3 && \
     npm install -g @vue/cli@5.0.9 @angular/cli@22.3.2
 
 # Check NPM test
